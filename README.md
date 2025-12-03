@@ -1,1 +1,3 @@
-# Proj_Parametros_PowerBI
+# Projeto DIO
+
+Desafio - Incluir parâmetros em gráficos no powerBI.
